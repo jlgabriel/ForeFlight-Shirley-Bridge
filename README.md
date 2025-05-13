@@ -2,6 +2,8 @@
 
 A bridge application that connects flight simulators using the ForeFlight Protocol to the Shirley protocol for flight instruments.
 
+Fly Shirley - AI Copilot, Trainer and Assistant (https://airplane.team/)
+
 ## Overview
 
 This application allows any flight simulator that supports ForeFlight's UDP protocol to connect to Shirley-compatible flight instruments. It acts as a protocol converter and data bridge between the two systems.

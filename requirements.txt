@@ -1,1 +1,5 @@
-websockets>=10.0 
+# WebSocket support for Shirley protocol communication
+websockets>=10.0,<14.0
+
+# Note: asyncio, logging, tkinter, socket, json, threading, dataclasses, sys, os, and datetime
+# are all part of the Python standard library (Python 3.7+) and don't need to be installed.
